@@ -1,0 +1,14 @@
+{
+  "name": "Pearl Studios",
+  "description": "A premium media production suite for music and video creators. Features include professional audio recording, video editing tools, a beat library, and booking services for studio sessions and video shoots.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Audio Recording",
+    "Video Editing",
+    "Studio Booking",
+    "Media Portfolio"
+  ]
+}
